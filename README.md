@@ -1,2 +1,2 @@
 # su2-so3-quantum-python
-Recurso computacional en Python para la enseñanza de las álgebras su(2) y so(3), simulación del doble recubrimiento SU(2)→SO(3) y cálculo numérico de coeficientes de Clebsch–Gordan para espín 1/2.
+su2-so3-quantum-python es un laboratorio virtual de código abierto desarrollado en Python (NumPy, SciPy, Matplotlib y SymPy) diseñado para cursos de física cuántica y física matemática. Permite verificar numéricamente las relaciones de conmutación de $su(2)$ y $so(3)$, visualizar el doble recubrimiento sobre la esfera de Bloch y diagonalizar el producto tensorial $\frac{1}{2} \otimes \frac{1}{2} = 1 \oplus 0$ para obtener los coeficientes de Clebsch–Gordan.
