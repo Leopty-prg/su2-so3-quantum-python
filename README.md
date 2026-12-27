@@ -1,2 +1,4 @@
 # su2-so3-quantum-python
+su2-so3-quantum-python is an open-source virtual lab developed in Python (NumPy, SciPy, Matplotlib, and SymPy) and designed for quantum physics and mathematical physics courses. It lets you numerically verify the commutation relations of su(2) and so(3), visualize the double cover on the Bloch sphere, and diagonalize the tensor product ½⊗½ = 1⊕0 to obtain the Clebsch–Gordan coefficients.
+
 su2-so3-quantum-python es un laboratorio virtual de código abierto desarrollado en Python (NumPy, SciPy, Matplotlib y SymPy) diseñado para cursos de física cuántica y física matemática. Permite verificar numéricamente las relaciones de conmutación de $su(2)$ y $so(3)$, visualizar el doble recubrimiento sobre la esfera de Bloch y diagonalizar el producto tensorial $\frac{1}{2} \otimes \frac{1}{2} = 1 \oplus 0$ para obtener los coeficientes de Clebsch–Gordan.
