@@ -1,6 +1,6 @@
 """
 Módulo de rotaciones y doble recubrimiento SU(2) -> SO(3).
-Autores: Leomar Acosta-Ballesteros, Xavier Alejandro Guevara Camanio
+Autores: Leomar Acosta-Ballesteros
 Licencia: MIT
 """
 
