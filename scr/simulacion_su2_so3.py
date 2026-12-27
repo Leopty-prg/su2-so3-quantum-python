@@ -1,6 +1,6 @@
 """
 Simulación numérica de su(2) y SO(3) en Python para la enseñanza del espín 1/2
-Autores: Leomar Acosta-Ballesteros, Xavier Alejandro Guevara Camanio
+Autores: Leomar Acosta-Ballesteros
 Licencia: MIT
 """
 
