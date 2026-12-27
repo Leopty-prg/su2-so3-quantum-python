@@ -1,6 +1,6 @@
 """
 Módulo de álgebras de Lie su(2) y so(3) para la enseñanza del espín 1/2.
-Autores: Leomar Acosta-Ballesteros, Xavier Alejandro Guevara Camanio
+Autores: Leomar Acosta-Ballesteros
 Licencia: MIT
 """
 
