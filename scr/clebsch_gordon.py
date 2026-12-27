@@ -1,7 +1,7 @@
 """
 Módulo de acoplamiento de momento angular 1/2 (x) 1/2 = 1 (+) 0
 y cálculo numérico/simbólico de coeficientes de Clebsch-Gordan.
-Autores: Leomar Acosta-Ballesteros, Xavier Alejandro Guevara Camanio
+Autores: Leomar Acosta-Ballesteros
 Licencia: MIT
 """
 
